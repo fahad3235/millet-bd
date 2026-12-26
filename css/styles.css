@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#faf6ec;color:#2b2413}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:20px 16px 8px;max-width:1000px;margin:auto}
+h1{margin:0;font-size:clamp(22px,5vw,34px)}#subtitle{margin:6px 0 0;color:#6b5d33}
+#langBtn{flex:none;padding:8px 14px;border:2px solid #b8860b;background:#fff8e1;border-radius:999px;font-weight:700;cursor:pointer}
+nav#tabs{display:flex;gap:8px;flex-wrap:wrap;max-width:1000px;margin:auto;padding:10px 16px}
+nav#tabs button{padding:8px 14px;border:1px solid #d8c690;background:#fff;border-radius:999px;cursor:pointer;font-weight:600}
+nav#tabs button.active{background:#8a6d1a;color:#fff;border-color:#8a6d1a}
+main{max-width:1000px;margin:auto;padding:8px 16px 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e6d9ae;border-radius:14px;padding:16px;box-shadow:0 1px 4px rgba(90,70,10,.08)}
+.card h3{margin:0 0 8px}.src{color:#8a7a45;font-size:12px;margin-top:10px}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;padding:10px;border:1px solid #cbbd85;border-radius:10px;font-size:16px;background:#fff}
+button.act{margin-top:14px;padding:11px 18px;border:0;border-radius:10px;background:#8a6d1a;color:#fff;font-weight:700;cursor:pointer}
+button.ghost{margin-top:14px;margin-left:8px;padding:11px 18px;border:1px solid #cbbd85;border-radius:10px;background:#fff;cursor:pointer;font-weight:600}
+.out{margin-top:14px;background:#fff8e1;border:1px solid #e6d9ae;border-radius:12px;padding:14px;line-height:1.7}
+.empty{color:#6b5d33}.fav{float:right;background:none;border:0;font-size:20px;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #e6d9ae;padding:9px;text-align:left}
+footer{max-width:1000px;margin:auto;padding:0 16px 28px;color:#8a7a45;font-size:13px}
+.quiz-q{margin:18px 0}.quiz-q label{font-weight:400;display:flex;gap:8px;align-items:center;margin:6px 0}
+.quiz-q input{width:auto}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
